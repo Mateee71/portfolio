@@ -1,0 +1,38 @@
+export const projects = [
+  {
+    id: 0,
+    locked: false,
+    title: "AtriumBeauty Szalon",
+    description: "[project.description]",
+    href: "http://atriumbeauty.hu/",
+    image: "/assets/images/atriumbeauty.png",
+    icon: "/assets/icons/react_v2.svg",
+  },
+  {
+    id: 1,
+    locked: false,
+    title: "AtriumBeauty Szalon - Dashboard",
+    description: "[project.description]",
+    href: "https://github.com/Mateee71/atrium-beauty-admin",
+    image: "/assets/images/atrium_admin.png",
+    icon: "/assets/icons/react_v2.svg",
+  },
+  {
+    id: 2,
+    locked: false,
+    title: "Szocske",
+    description: "[project.description]",
+    href: "http://szocske.hu/",
+    image: "/assets/images/mercedes_edited.jpg",
+    icon: "/assets/icons/html5_v2.svg",
+  },
+  {
+    id: 3,
+    locked: true,
+    title: "WebProject",
+    description: "[project.description]",
+    href: "/kkwebproject/login.php",
+    image: "/assets/images/coding.gif",
+    icon: "/assets/icons/php.svg",
+  },
+]

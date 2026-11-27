@@ -1,0 +1,20 @@
+/node_modules/
+/.next/
+/out/
+*.tsbuildinfo
+next-env.d.ts
+
+.env*
+.dev.vars*
+*.pem
+
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+/public/assets/images/kovács.afdesign
+/public/assets/images/space-oddity.gif
+
+# Separate PHP application with server-side database configuration
+/public/kkwebproject/
